@@ -1,6 +1,6 @@
 // Read API configuration dynamically from environment variables
-export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5005/api';
-export const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || 'http://localhost:5005';
+export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://chaya-backend-a0kj.onrender.com/api';
+export const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || 'https://chaya-backend-a0kj.onrender.com';
 
 export const getAuthToken = () => {
   return localStorage.getItem('recruitcrm_admin_token') || '';
